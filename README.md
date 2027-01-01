@@ -1,5 +1,7 @@
 # makefun-boost-20270101
 
+[![badge](https://make.fun/badge/boost-x-daily-20261231-2000.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000) [![rank](https://make.fun/badge/boost-x-daily-20261231-2000/fivefone2233/makefun-boost-20270101/rank.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000) [![reward](https://make.fun/badge/boost-x-daily-20261231-2000/fivefone2233/makefun-boost-20270101/reward.svg)](https://make.fun/bounty/boost-x-daily-20261231-2000)
+
 Entry for the make.fun Boost bounty **"Boost make.fun's newest posts on X"**
 (competition `boost-x-daily-20261231-2000`, 2027-01-01 round).
 
